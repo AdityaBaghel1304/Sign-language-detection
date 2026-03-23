@@ -1,0 +1,15 @@
+# Core libraries
+opencv-python
+mediapipe
+numpy
+scikit-learn
+tensorflow
+keras
+
+# Visualization & utilities
+matplotlib
+pandas
+seaborn
+
+# Logging & monitoring
+tensorboard
